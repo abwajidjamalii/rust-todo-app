@@ -1,2 +1,7 @@
+# Ignore build artifacts
 /target
-result
+
+# Ignore backup files
+*.log
+*.tmp
+*.swp

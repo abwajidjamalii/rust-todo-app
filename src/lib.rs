@@ -467,4 +467,4 @@ Todo is a blazingly fast CLI program written in Rust.
     - sort-undone-dsc: Sorts all pending tasks in descending order.
         Example: todo sort-undone-dsc
     
-Report any bugs or issues at: https://github.com/abwajidjamali/rust-todo";
+Report any bugs or issues at: https://github.com/abwajidjamali/rust-todo-app";

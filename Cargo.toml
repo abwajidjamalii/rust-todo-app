@@ -4,11 +4,11 @@ version = "1.0.2"
 edition = "2021"
 categories = ["command-line-utilities", "command-line-interface"]
 description = "CLI program to manage todo list."
-documentation = "https://github.com/wajidjamali/todo-rust"
+documentation = "https://github.com/wajidjamali/rust-todo-app"
 readme = "README.md"
 authors = ["wajidjamali"]
 keywords = ["cli", "todo"]
-repository = "https://github.com/wajidjamali/todo-rust"
+repository = "https://github.com/wajidjamali/rust-todo-app"
 license-file = "LICENSE"
 
 [lib]

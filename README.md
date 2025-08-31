@@ -20,7 +20,7 @@ Manage your daily tasks right from your terminal, no GUI, just power.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/abwajidjamali/todo-rust.git
+git clone https://github.com/abwajidjamali/rust-todo-app.git
 cd todo-rust
 ```
 
@@ -68,4 +68,10 @@ The following commands are available:
 See the LICENSE file for license rights and limitations.
 
 # 🧑‍💻 Author
-Made with ❤️ by Abdul Wajid
+Abdul Wajid
+
+# 🧑‍💻 Twitter
+@abwajidjamali
+
+# 🧑‍💻 Linkedin
+linkedin.com/in/abwajidjamali

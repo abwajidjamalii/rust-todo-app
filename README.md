@@ -1,4 +1,4 @@
-# 📝 todo-rust
+# 📝 Todo App Built in Rust
 
 A **blazingly fast** and easy-to-use **command-line todo app** written in Rust.  
 Manage your daily tasks right from your terminal, no GUI, just power.
@@ -67,11 +67,11 @@ The following commands are available:
 # 📄 License
 See the LICENSE file for license rights and limitations.
 
-# 🧑‍💻 Author
+### 🧑‍💻 Author
 Abdul Wajid
 
-# 🧑‍💻 Twitter
-@abwajidjamali
+### 🧑‍💻 Email
+abdulwajidjamali6@gmail.com
 
-# 🧑‍💻 Linkedin
+### 🧑‍💻 Linkedin
 linkedin.com/in/abwajidjamali
